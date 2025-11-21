@@ -1,0 +1,5 @@
+{
+  "name": "SmartGuard - PII Filter",
+  "description": "An intelligent sensitive information filter that detects, highlights, and sanitizes Personally Identifiable Information (PII) including credit cards, SSNs, and passports using Gemini AI.",
+  "requestFramePermissions": []
+}
